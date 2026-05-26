@@ -3,6 +3,8 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
+import Image from "next/image";
+import logo from "@/assets/images/logo.png";
 
 const navLinks = [
   { label: "Sobre", href: "#sobre" },
@@ -49,12 +51,12 @@ export default function Navbar() {
             onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
             className="group"
           >
-            <span
-              className="font-serif text-2xl font-bold tracking-[0.15em] text-gradient"
-              style={{ fontFamily: "var(--font-playfair)" }}
-            >
-              VVEVA
-            </span>
+            <Image
+              src={logo}
+              alt="VVEVA"
+              height={72}
+              className="h-20 w-auto object-contain"
+            />
           </a>
 
           {/* Desktop Nav */}

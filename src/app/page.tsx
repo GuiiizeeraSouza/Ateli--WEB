@@ -19,7 +19,7 @@ export default function Home() {
       <Features />
       <Gallery />
       <HowItWorks />
-      <Testimonials />
+      {/* <Testimonials /> */}
       <CTA />
       <Footer />
     </div>

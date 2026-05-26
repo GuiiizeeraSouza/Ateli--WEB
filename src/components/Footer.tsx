@@ -54,29 +54,22 @@ export default function Footer() {
             </p>
             <div className="flex flex-col gap-3">
               <a
-                href="https://instagram.com/vveva"
+                href="https://instagram.com/VVEVAATELIE"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 text-[#F5F3F0]/50 hover:text-[#B28B58] transition-colors duration-300 text-sm"
               >
                 <Share2 size={16} />
-                Instagram @vveva
+                Instagram @VVEVAATELIE
               </a>
               <a
-                href="https://wa.me/5500000000000"
+                href="https://wa.me/5548996513911"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-3 text-[#F5F3F0]/50 hover:text-[#B28B58] transition-colors duration-300 text-sm"
               >
                 <MessageCircle size={16} />
                 WhatsApp
-              </a>
-              <a
-                href="mailto:contato@vveva.com.br"
-                className="flex items-center gap-3 text-[#F5F3F0]/50 hover:text-[#B28B58] transition-colors duration-300 text-sm"
-              >
-                <Mail size={16} />
-                contato@vveva.com.br
               </a>
             </div>
           </div>

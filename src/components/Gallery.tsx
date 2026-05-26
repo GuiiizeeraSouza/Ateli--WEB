@@ -4,80 +4,66 @@ import { useState, useRef } from "react";
 import { motion, useInView, AnimatePresence } from "framer-motion";
 import Image from "next/image";
 
-type Category = "todos" | "infantil" | "adulto" | "softs" | "colecoes";
+type Category = "todos" | "softs" | "softs-personalizados" | "pijamas-infantis" | "moletons" | "uniformes";
 
 const categories: { key: Category; label: string }[] = [
   { key: "todos", label: "Todos" },
-  { key: "infantil", label: "Infantil" },
-  { key: "adulto", label: "Adulto" },
   { key: "softs", label: "Softs" },
-  { key: "colecoes", label: "Coleções" },
+  { key: "softs-personalizados", label: "Softs Personalizados" },
+  { key: "pijamas-infantis", label: "Pijamas Infantis" },
+  { key: "moletons", label: "Conjuntos de Moletom" },
+  { key: "uniformes", label: "Uniformes Escolares" },
 ];
 
 const galleryItems = [
   {
     id: 1,
-    src: "/images/hero.png",
-    alt: "Soft premium country — VVEVA",
-    title: "Soft Premium Country",
-    category: "softs" as Category,
+    src: "/images/moletons.png",
+    alt: "Conjuntos de moletom — VVEVA",
+    title: "Conjuntos de Moletom",
+    category: "moletons" as Category,
     span: "row-span-2",
   },
   {
     id: 2,
-    src: "/images/casal-soft.png",
-    alt: "Casal com softs adulto premium",
-    title: "Softs Adulto Premium",
-    category: "adulto" as Category,
-    span: "",
-  },
-  {
-    id: 3,
-    src: "/images/infantil.png",
-    alt: "Linha infantil VVEVA",
-    title: "Linha Infantil",
-    category: "infantil" as Category,
+    src: "/images/soft-personalizado.png",
+    alt: "Softs personalizados — VVEVA",
+    title: "Softs Personalizados",
+    category: "softs-personalizados" as Category,
     span: "",
   },
   {
     id: 4,
-    src: "/images/soft-cavalo.png",
-    alt: "Soft VVEVA — coleção equestre",
-    title: "Coleção Equestre",
-    category: "colecoes" as Category,
-    span: "row-span-2",
-  },
-  {
-    id: 5,
-    src: "/images/soft-personalizado.png",
-    alt: "Soft com logo personalizado",
-    title: "Soft Personalizado",
-    category: "adulto" as Category,
+    src: "/images/childrens.png",
+    alt: "Softs infantis — VVEVA",
+    title: "Softs Infantis",
+    category: "pijamas-infantis" as Category,
     span: "",
   },
   {
     id: 6,
-    src: "/images/infantil.png",
-    alt: "Soft infantil premium",
-    title: "Soft Infantil",
-    category: "softs" as Category,
+    src: "/images/pijamas.png",
+    alt: "Pijamas infantis — VVEVA",
+    title: "Pijamas Infantis",
+    category: "pijamas-infantis" as Category,
     span: "",
   },
   {
     id: 7,
     src: "/images/campo.png",
-    alt: "Lookbook campo VVEVA",
-    title: "Lookbook Campo",
-    category: "colecoes" as Category,
+    alt: "Uniformes escolares — VVEVA",
+    title: "Uniformes Escolares",
+    category: "uniformes" as Category,
     span: "",
   },
   {
     id: 8,
-    src: "/images/casal-soft.png",
-    alt: "Coleção adulto exclusiva",
-    title: "Coleção Exclusiva",
-    category: "adulto" as Category,
+    src: "/images/softs.png",
+    alt: "Softs — VVEVA",
+    title: "Softs",
+    category: "softs" as Category,
     span: "col-span-2",
+    objectPosition: "center 20%",
   },
 ];
 
@@ -100,13 +86,15 @@ function GalleryItem({
       exit={{ opacity: 0, scale: 0.9 }}
       transition={{ duration: 0.5, delay: index * 0.05 }}
       className={`group relative overflow-hidden bg-[#1a1a1a] cursor-pointer ${item.span}`}
+      style={{ minHeight: "16rem" }}
     >
-      <div className="relative w-full h-64 sm:h-72">
+      <div className="absolute inset-0">
         <Image
           src={item.src}
           alt={item.alt}
           fill
-          className="object-cover object-center transition-transform duration-700 group-hover:scale-110"
+          className="object-cover transition-transform duration-700 group-hover:scale-110"
+          style={{ objectPosition: item.objectPosition ?? "center" }}
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
         />
 

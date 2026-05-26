@@ -18,8 +18,8 @@ export default function CTA() {
       {/* Background image */}
       <div className="absolute inset-0">
         <Image
-          src="/images/soft-cavalo.png"
-          alt="Soft VVEVA — estilo campo premium"
+          src="/images/imagemFundo.jpeg"
+          alt="Fundo VVEVA"
           fill
           className="object-cover object-center"
           sizes="100vw"
@@ -82,7 +82,7 @@ export default function CTA() {
               Solicitar orçamento
             </button>
             <a
-              href="https://wa.me/5500000000000"
+              href="https://wa.me/5548996513911"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-3 px-8 py-5 border border-[#F5F3F0]/30 text-[#F5F3F0] font-medium text-sm tracking-widest uppercase hover:border-[#B28B58] hover:text-[#B28B58] transition-all duration-300"
